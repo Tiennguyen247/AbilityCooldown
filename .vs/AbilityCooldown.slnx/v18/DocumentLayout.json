@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\nt803\\documents\\abilitycooldown\\assets\\scripts\\abilities\\abilityloadoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\abilities\\abilityloadoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\nt803\\documents\\abilitycooldown\\assets\\scripts\\ui\\resourcebarui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\resourcebarui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\nt803\\documents\\abilitycooldown\\assets\\scripts\\ui\\abilityslotui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\abilityslotui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Abilities\\AbilitySlot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Abilities\\AbilitySlot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\nt803\\documents\\abilitycooldown\\assets\\scripts\\core\\playervitals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\playervitals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\nt803\\documents\\abilitycooldown\\assets\\scripts\\core\\abilitydefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\abilitydefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResourceBarUI.cs",
+              "DocumentMoniker": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\UI\\ResourceBarUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\ResourceBarUI.cs",
+              "ToolTip": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\UI\\ResourceBarUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\ResourceBarUI.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T14:10:38.245Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AbilitySlotUI.cs",
+              "DocumentMoniker": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\UI\\AbilitySlotUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\AbilitySlotUI.cs",
+              "ToolTip": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\UI\\AbilitySlotUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\AbilitySlotUI.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAswHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T14:09:35.784Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AbilityLoadoutController.cs",
+              "DocumentMoniker": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Abilities\\AbilityLoadoutController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Abilities\\AbilityLoadoutController.cs",
+              "ToolTip": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Abilities\\AbilityLoadoutController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Abilities\\AbilityLoadoutController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA4wA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T13:34:25.816Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerVitals.cs",
+              "DocumentMoniker": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Core\\PlayerVitals.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\PlayerVitals.cs",
+              "ToolTip": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Core\\PlayerVitals.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\PlayerVitals.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T13:31:13.254Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AbilityDefinition.cs",
+              "DocumentMoniker": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Core\\AbilityDefinition.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\AbilityDefinition.cs",
+              "ToolTip": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Core\\AbilityDefinition.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\AbilityDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T13:31:10.655Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AbilitySlot.cs",
+              "DocumentMoniker": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Abilities\\AbilitySlot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Abilities\\AbilitySlot.cs",
+              "ToolTip": "C:\\Users\\nt803\\Documents\\AbilityCooldown\\Assets\\Scripts\\Abilities\\AbilitySlot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Abilities\\AbilitySlot.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAswGgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T13:31:05.642Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
